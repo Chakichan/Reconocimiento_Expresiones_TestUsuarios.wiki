@@ -1,5 +1,3 @@
-# PROPÓSITO
-
  Los test de usuario son un elemento clave a la hora de detectar los principales
  problemas de usabilidad e interacción en el software en proceso de desarrollo.
 
